@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="#" class="logo">GameSite</a>
+        <div class="nav-links">
+            <a href="#game">Play Game</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+    
+    <!-- Game Title -->
+    <div class="game-title">
+        <h1>Tic Tac Toe</h1>
+    </div>
+    
+    <!-- Game Section -->
+    <section id="game" class="game-container">
+        <div class="game-board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+        <div class="game-status">Player X's turn</div>
+        <button class="reset-btn">Reset Game</button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-container">
+        <div class="about-title">About Tic Tac Toe</div>
+        <div class="about-description">
+            Tic Tac Toe is a simple game where two players take turns marking a square on a 3x3 grid. 
+            The first player to get three of their marks in a row wins the game.
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>

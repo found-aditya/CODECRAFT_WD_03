@@ -1,0 +1,154 @@
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar styles */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1e293b;
+    font-weight: 500;
+}
+
+/* Game title */
+.game-title {
+    margin-top: 80px; /* space for navbar */
+    text-align: center;
+    color: #333;
+}
+
+/* Game container */
+.game-container {
+    width: 300px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Game board */
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    margin: 20px 0;
+}
+
+.cell {
+    height: 100px;
+    background: white;
+    border: 2px solid #aaa;
+    font-size: 45px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.cell:hover {
+    background: #e3f2fd;
+    transform: scale(1.05);
+}
+
+/* Winning highlight */
+.cell.winner {
+    background: #4caf50 !important;
+    color: white;
+    animation: glow 1s infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 5px #4caf50; }
+    to { box-shadow: 0 0 20px #4caf50; }
+}
+
+/* Status text */
+.game-status {
+    margin: 10px 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Reset button */
+.reset-btn {
+    padding: 12px 25px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.reset-btn:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+/* About section */
+.about-container {
+    text-align: center;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 600px;
+}
+
+.about-title {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.about-description {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .cell {
+        height: 80px;
+        font-size: 35px;
+    }
+    .reset-btn {
+        font-size: 14px;
+    }
+}
